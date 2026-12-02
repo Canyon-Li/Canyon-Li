@@ -216,9 +216,9 @@
 
   </g>
   <g id="currentStatsNumberText" opacity="1">
-      <text id="currentStatsNumberTextType1" x="279" y="32" class="textCurrentStatsNumberStyle">51</text>
+      <text id="currentStatsNumberTextType1" x="279" y="32" class="textCurrentStatsNumberStyle">52</text>
       <text id="currentStatsNumberTextType2" x="323" y="57.5" class="textCurrentStatsNumberStyle">3</text>
-      <text id="currentStatsNumberTextType3" x="323" y="92.5" class="textCurrentStatsNumberStyle">21</text>
+      <text id="currentStatsNumberTextType3" x="323" y="92.5" class="textCurrentStatsNumberStyle">26</text>
       <text id="currentStatsNumberTextType4" x="279" y="118" class="textCurrentStatsNumberStyle">44</text>
       <text id="currentStatsNumberTextType5" x="232" y="92.5" class="textCurrentStatsNumberStyle">90</text>
       <text id="currentStatsNumberTextType6" x="232" y="57.5" class="textCurrentStatsNumberStyle">0</text>
@@ -242,7 +242,7 @@
   </g>
   <g id="text">
     <g id="averageText" opacity="1">
-      <text id="textAverage" x="40" y="76" class="textCurrentAverageStyle" dominant-baseline="middle" text-anchor="middle">35</text>
+      <text id="textAverage" x="40" y="76" class="textCurrentAverageStyle" dominant-baseline="middle" text-anchor="middle">36</text>
     </g>
     <g id="textAverageLabel" opacity="1">
       <text x="62" y="72" class="textLabelStyle">Average</text>
